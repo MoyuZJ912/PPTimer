@@ -1,0 +1,13 @@
+{
+  "timer_type": "countup",
+  "countdown_minutes": 0,
+  "countdown_seconds": 5,
+  "sound_notification": true,
+  "silent_mode": false,
+  "theme": "day",
+  "opacity": 70,
+  "position": {
+    "x": 10,
+    "y": 10
+  }
+}
